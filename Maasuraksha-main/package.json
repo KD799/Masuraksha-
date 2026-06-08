@@ -1,0 +1,11 @@
+{
+  "name": "maasuraksha",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-backend": "cd MAASURAKSHA/backend && npm install",
+    "start": "cd MAASURAKSHA/backend && npm start",
+    "dev": "cd MAASURAKSHA/backend && npm run dev",
+    "seed": "cd MAASURAKSHA/backend && npm run seed"
+  }
+}
